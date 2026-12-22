@@ -38,7 +38,6 @@ class DropdownButton{
 			element.style.height = "0px";
 			const dropdowns = element.querySelectorAll("button");
 			dropdowns[0].style.height = "0px";
-			dropdowns[1].style.height = "0px";
 		}
 
 		this.times_clicked[cssClassNum] = 0;
