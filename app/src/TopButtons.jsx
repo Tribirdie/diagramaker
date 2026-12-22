@@ -20,7 +20,6 @@ class DropdownButton{
 			else{
 				element.style.height = "10vh";
 				element.querySelectorAll("button")[0].style.height = "10vh";
-				element.querySelectorAll("button")[1].style.height = "10vh";
 			}
 
 			this.times_clicked[cssClassNum] += 1;
